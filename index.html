@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta
+			name="description"
+			content="Emmanuel Eneh — Junior Frontend Web Developer. Open to internships and freelance projects." />
+		<title>Emmanuel Eneh — Frontend Developer</title>
+		<!-- Production build: ./dist/styles.css -->
+		<link rel="stylesheet" href="./dist/styles.css" />
+		<!-- Quick preview: uncomment to use Tailwind CDN during development
+		<script src="https://cdn.tailwindcss.com"></script>
+		--></head>
+	<body class="bg-white text-slate-800 antialiased">
+		<a
+			class="sr-only focus:not-sr-only focus:sr-only absolute left-4 top-4 bg-white px-3 py-2 rounded shadow"
+			href="#main"
+			>Skip to content</a
+		>
+		<header class="sticky top-0 z-40 bg-white/75 backdrop-blur-sm border-b">
+			<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Primary">
+				<div class="flex items-center justify-between h-16">
+					<div class="flex items-center gap-4">
+						<a href="#home" class="text-xl font-semibold text-primary"
+							>Emmanuel</a
+						>
+					</div>
+					<div class="hidden md:flex items-center gap-6">
+						<a href="#home" class="hover:underline">Home</a>
+						<a href="#about" class="hover:underline">About</a>
+						<a href="#projects" class="hover:underline">Projects</a>
+						<a href="#services" class="hover:underline">Services</a>
+						<a href="#contact" class="hover:underline">Contact</a>
+						<a href="#contact" class="btn btn-primary">Hire Me</a>
+					</div>
+					<div class="md:hidden">
+						<button
+							id="mobile-menu-button"
+							type="button"
+							aria-controls="mobile-menu"
+							aria-expanded="false"
+							aria-label="Toggle navigation"
+							class="p-2 rounded-md focus:outline-none focus:ring">
+							<svg
+								id="icon-open"
+								class="w-6 h-6"
+								fill="none"
+								stroke="currentColor"
+								viewBox="0 0 24 24">
+								<path
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									stroke-width="2"
+									d="M4 6h16M4 12h16M4 18h16" />
+							</svg>
+							<svg
+								id="icon-close"
+								class="w-6 h-6 hidden"
+								fill="none"
+								stroke="currentColor"
+								viewBox="0 0 24 24">
+								<path
+									stroke-linecap="round"
+									stroke-linejoin="round"
+									stroke-width="2"
+									d="M6 18L18 6M6 6l12 12" />
+							</svg>
+						</button>
+					</div>
+				</div>
+				<div id="mobile-menu" class="md:hidden hidden">
+					<div class="px-2 pt-2 pb-3 space-y-1">
+						<a href="#home" class="block px-3 py-2 rounded-md">Home</a>
+						<a href="#about" class="block px-3 py-2 rounded-md">About</a>
+						<a href="#projects" class="block px-3 py-2 rounded-md">Projects</a>
+						<a href="#services" class="block px-3 py-2 rounded-md">Services</a>
+						<a href="#contact" class="block px-3 py-2 rounded-md">Contact</a>
+						<a
+							href="#contact"
+							class="block px-3 py-2 rounded-md btn btn-primary"
+							>Hire Me</a
+						>
+					</div>
+				</div>
+			</nav>
+		</header>
+
+		<main id="main" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+			<!-- HERO -->
+			<section
+				id="home"
+				class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+				<div>
+					<p class="text-sm text-primary font-medium">Hello 👋</p>
+					<h1 class="mt-4 text-3xl sm:text-4xl font-extrabold">
+						Hi, I'm Emmanuel Eneh
+					</h1>
+					<p class="text-xl text-slate-600 mt-2">
+						Junior Frontend Web Developer
+					</p>
+					<p class="mt-4 text-slate-600 max-w-xl">
+						I build responsive, modern websites for businesses and startups.
+					</p>
+					<p
+						class="mt-4 inline-block bg-primary/10 text-primary px-3 py-1 rounded">
+						Open to Frontend Internships & Freelance Projects
+					</p>
+					<div class="mt-6 flex flex-wrap gap-3">
+						<a href="#contact" class="btn btn-primary">Hire Me</a>
+						<a href="#projects" class="btn btn-secondary">View Projects</a>
+						<a
+							href="./assets/CV_Emmanuel_Eneh.pdf"
+							class="btn btn-outline"
+							download
+							>Download CV</a
+						>
+					</div>
+				</div>
+				<div class="flex justify-center md:justify-end">
+					<div
+						class="w-56 h-56 rounded-xl shadow-lg overflow-hidden bg-slate-50 flex items-center justify-center">
+						<img
+							src="assets/avatar.svg"
+							alt="Emmanuel Eneh avatar"
+							class="w-48 h-48" />
+					</div>
+				</div>
+			</section>
+
+			<!-- ABOUT -->
+			<section id="about" class="mt-20">
+				<h2 class="text-2xl font-semibold">About Me</h2>
+				<p class="mt-4 text-slate-600 max-w-3xl">
+					I'm a junior frontend developer focused on building accessible,
+					responsive UI and delightful user experiences. I enjoy translating
+					designs into pixel-perfect interfaces, optimizing performance, and
+					learning new tools. Open to internships and freelance work to
+					contribute to real products and grow professionally.
+				</p>
+			</section>
+
+			<!-- SKILLS -->
+			<section id="skills" class="mt-12">
+				<h3 class="text-xl font-semibold">What I Can Do</h3>
+				<div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+					<div class="card">
+						<div class="icon">🌐</div>
+						<h4 class="font-medium">Responsive Websites</h4>
+						<p class="text-sm text-slate-600">HTML, CSS, Tailwind</p>
+					</div>
+					<div class="card">
+						<div class="icon">🧩</div>
+						<h4 class="font-medium">UI Development</h4>
+						<p class="text-sm text-slate-600">JavaScript, Tailwind CSS</p>
+					</div>
+					<div class="card">
+						<div class="icon">✍️</div>
+						<h4 class="font-medium">Forms & Interaction</h4>
+						<p class="text-sm text-slate-600">Validation & UX feedback</p>
+					</div>
+					<div class="card">
+						<div class="icon">⚡</div>
+						<h4 class="font-medium">Site Optimization</h4>
+						<p class="text-sm text-slate-600">Performance & basic SEO</p>
+					</div>
+				</div>
+			</section>
+
+			<!-- PROJECTS -->
+			<section id="projects" class="mt-12">
+				<h3 class="text-xl font-semibold">Recent Projects</h3>
+				<div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+					<!-- Card 1 -->
+					<article class="project-card">
+						<img
+							src="assets/project-1.svg"
+							alt="Business Website thumbnail"
+							class="project-thumb" />
+						<h4 class="mt-3 font-medium">Business Website</h4>
+						<p class="text-sm text-slate-600">
+							Clean, responsive business site for local services.
+						</p>
+						<p class="text-xs text-slate-500 mt-1">Tech: HTML, Tailwind, JS</p>
+						<div class="mt-3 flex gap-2">
+							<a class="btn btn-secondary" href="#">Live Demo</a>
+							<a class="btn btn-outline" href="#">GitHub Code</a>
+						</div>
+					</article>
+
+					<!-- Card 2 -->
+					<article class="project-card">
+						<img
+							src="assets/project-2.svg"
+							alt="Portfolio Website thumbnail"
+							class="project-thumb" />
+						<h4 class="mt-3 font-medium">Portfolio Website</h4>
+						<p class="text-sm text-slate-600">
+							A personal portfolio showcasing projects and skills.
+						</p>
+						<p class="text-xs text-slate-500 mt-1">Tech: HTML, Tailwind, JS</p>
+						<div class="mt-3 flex gap-2">
+							<a class="btn btn-secondary" href="#">Live Demo</a>
+							<a class="btn btn-outline" href="#">GitHub Code</a>
+						</div>
+					</article>
+
+					<!-- Card 3 -->
+					<article class="project-card">
+						<img
+							src="assets/project-3.svg"
+							alt="Landing Page thumbnail"
+							class="project-thumb" />
+						<h4 class="mt-3 font-medium">Landing Page</h4>
+						<p class="text-sm text-slate-600">
+							High-converting landing page for a marketing campaign.
+						</p>
+						<p class="text-xs text-slate-500 mt-1">Tech: HTML, Tailwind, JS</p>
+						<div class="mt-3 flex gap-2">
+							<a class="btn btn-secondary" href="#">Live Demo</a>
+							<a class="btn btn-outline" href="#">GitHub Code</a>
+						</div>
+					</article>
+				</div>
+			</section>
+
+			<!-- SERVICES -->
+			<section id="services" class="mt-12">
+				<h3 class="text-xl font-semibold">Services</h3>
+				<p class="mt-2 text-slate-600">
+					Looking for a frontend intern or freelance developer? I'm ready to
+					help.
+				</p>
+				<div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+					<div class="card">Business Websites</div>
+					<div class="card">Portfolio Websites</div>
+					<div class="card">Landing Pages</div>
+					<div class="card">UI Fixes & Updates</div>
+				</div>
+				<div class="mt-6">
+					<a href="#contact" class="btn btn-primary">Request a Project</a>
+				</div>
+			</section>
+
+			<!-- CONTACT -->
+			<section id="contact" class="mt-12">
+				<h3 class="text-xl font-semibold">Let's Work Together</h3>
+				<div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+					<form id="contact-form" class="space-y-4">
+						<div>
+							<label for="name" class="block text-sm font-medium">Name</label>
+							<input
+								id="name"
+								name="name"
+								required
+								class="mt-1 block w-full form-input" />
+						</div>
+						<div>
+							<label for="email" class="block text-sm font-medium">Email</label>
+							<input
+								id="email"
+								name="email"
+								type="email"
+								required
+								class="mt-1 block w-full form-input" />
+						</div>
+						<div>
+							<label for="message" class="block text-sm font-medium"
+								>Message</label
+							>
+							<textarea
+								id="message"
+								name="message"
+								rows="4"
+								required
+								class="mt-1 block w-full form-input"></textarea>
+						</div>
+						<div>
+							<button type="submit" class="btn btn-primary">
+								Send Message
+							</button>
+						</div>
+						<p class="text-sm text-slate-600">
+							Or email me at
+							<a href="mailto:hello@example.com" class="text-primary"
+								>immanueleneh@gmail.com</a
+							>
+						</p>
+					</form>
+
+					<div>
+						<p class="text-slate-600">Connect with me</p>
+						<div class="mt-4 flex gap-4">
+							<a
+								href="#"
+								aria-label="GitHub"
+								class="text-slate-600 hover:text-primary"
+								>GitHub</a
+							>
+							<a
+								href="#"
+								aria-label="Twitter"
+								class="text-slate-600 hover:text-primary"
+								>Twitter</a
+							>
+							<a
+								href="#"
+								aria-label="LinkedIn"
+								class="text-slate-600 hover:text-primary"
+								>LinkedIn</a
+							>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="bg-slate-900 text-slate-200 mt-12">
+			<div
+				class="max-w-6xl mx-auto px-4 py-6 flex items-center justify-between">
+				<div>
+					<div class="font-semibold">Emmanuel Eneh</div>
+					<div class="text-sm text-slate-400">Junior Frontend Developer</div>
+				</div>
+				<div class="text-sm">© <span id="year"></span> Emmanuel Eneh</div>
+			</div>
+		</footer>
+
+		<script src="js/main.js"></script>
+	</body>
+</html>
